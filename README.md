@@ -8,6 +8,9 @@
 - One-command **local Anvil demo** with two agents, separate keys, separate MCP processes, and exact USDC balance assertions.
 
 > Built for SIC Bounty P1: *Public integration of sic-escrow-mcp with a popular agent framework* ([siccfo/sic-escrow#111](https://github.com/siccfo/sic-escrow/issues/111)).
+> - Submission PR to SIC's README: <https://github.com/siccfo/sic-escrow/pull/157>
+> - Proposal comment: <https://github.com/siccfo/sic-escrow/issues/111#issuecomment-8117432003>
+>
 > SIC is AI-reviewed only, **not independently audited**, capped at 100 USDC per task and 1,000 USDC total, and the founding team earns a 0.50% fee. This repository does not modify SIC's contracts and makes no promises of returns.
 
 ## SIC links
@@ -257,7 +260,7 @@ Errors: `SicPolicyError` (local policy refused before MCP), `SicToolError` (MCP 
 ## Tests and CI
 
 - `tests/test_toolkit.py` — 21 unit tests (standard library `unittest`, no network or chain): default read-only exposure, double write gate, signer requirement, spend caps in USDC and base units, hard ceiling, mainnet refusal/opt-in, child env key hygiene, secret redaction, argument validation, and Camel `FunctionTool` schema generation.
-- `.github/workflows/ci.yml` — runs the unit tests on Python 3.10, 3.11 and 3.12.
+- `.github/workflows/ci.yml` — runs the unit tests on Python 3.10, 3.11 and 3.12. (GitHub Actions runs are currently blocked by a billing lock on the repository owner's account; local runs are the verified source of truth.)
 
 ```bash
 python -m pytest -q
